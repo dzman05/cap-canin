@@ -12,7 +12,9 @@ window.CAP_CANIN_CONFIG = {
     methode15: "https://1tpe.net/go.php?dat=ZHptYW4wNS5uZW9haWQuMw==&tk=",
     proprete: "https://1tpe.net/go.php?dat=ZHptYW4wNS5ib25jaGllbi4x&tk=",
     lecons7: "https://1tpe.net/go.php?dat=ZHptYW4wNS5ib25jaGllbi4y&tk=",
-    aboiements: "https://1tpe.net/go.php?dat=ZHptYW4wNS5ib25jaGllbi41&tk="
+    aboiements: "https://1tpe.net/go.php?dat=ZHptYW4wNS5ib25jaGllbi41&tk=",
+    // Remplacez cette ligne par votre lien de paiement vendeur 1TPE dès la validation du produit
+    vendeur30j: "https://cap-canin.pages.dev/offre-30-jours.html#prix"
   },
 
   products: {
