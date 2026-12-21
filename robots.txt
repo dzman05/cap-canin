@@ -24,3 +24,4 @@ User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://cap-canin.pages.dev/sitemap.xml
+Sitemap: https://cap-canin.pages.dev/sitemap-pages.xml

@@ -15,6 +15,10 @@
   Content-Type: application/xml; charset=utf-8
   Cache-Control: public, max-age=3600
 
+/sitemap-pages.xml
+  Content-Type: application/xml; charset=utf-8
+  Cache-Control: public, max-age=3600
+
 /checklist-proprete-chiot.pdf
   Content-Disposition: attachment; filename="checklist-proprete-chiot.pdf"
   Cache-Control: public, max-age=86400
