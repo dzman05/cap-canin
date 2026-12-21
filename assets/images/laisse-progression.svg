@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-labelledby="tl dl">
+  <title id="tl">Progression du rappel et de la marche en laisse</title>
+  <desc id="dl">De la maison au jardin, puis à la longe en parc calme et enfin aux distractions.</desc>
+  <rect width="1200" height="440" rx="20" fill="#154032"/>
+  <text x="600" y="66" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="31" font-weight="800" fill="#fff">Escalier de progression : laisse détendue &amp; rappel fiable</text>
+  <text x="600" y="98" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#c7d9cf">Montez d’un niveau uniquement quand votre chien réussit 8 fois sur 10</text>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="60" y="255" width="245" height="125" rx="14" fill="#e6f2ec"/>
+    <text x="182" y="294" text-anchor="middle" font-size="19" font-weight="800" fill="#154032">Palier 1 : Maison</text>
+    <text x="182" y="324" text-anchor="middle" font-size="14" fill="#1f2924">Nom + Assis + rappel</text>
+    <text x="182" y="346" text-anchor="middle" font-size="14" fill="#526058">0 distraction, friandises</text>
+
+    <rect x="335" y="215" width="245" height="165" rx="14" fill="#fff"/>
+    <text x="457" y="262" text-anchor="middle" font-size="19" font-weight="800" fill="#154032">Palier 2 : Rue calme</text>
+    <text x="457" y="294" text-anchor="middle" font-size="14" fill="#1f2924">Exercice « Statue »</text>
+    <text x="457" y="316" text-anchor="middle" font-size="14" fill="#526058">Stop dès que ça tend,</text>
+    <text x="457" y="338" text-anchor="middle" font-size="14" fill="#526058">récompense laisse molle.</text>
+
+    <rect x="610" y="175" width="245" height="205" rx="14" fill="#fff2e8"/>
+    <text x="732" y="226" text-anchor="middle" font-size="19" font-weight="800" fill="#b95315">Palier 3 : Longe 10 m</text>
+    <text x="732" y="258" text-anchor="middle" font-size="14" fill="#1f2924">Rappel en extérieur</text>
+    <text x="732" y="280" text-anchor="middle" font-size="14" fill="#526058">Un seul mot joyeux,</text>
+    <text x="732" y="302" text-anchor="middle" font-size="14" fill="#526058">fête &amp; liberté après.</text>
+
+    <rect x="885" y="135" width="255" height="245" rx="14" fill="#d96b27"/>
+    <text x="1012" y="196" text-anchor="middle" font-size="19" font-weight="800" fill="#fff">Palier 4 : Distractions</text>
+    <text x="1012" y="232" text-anchor="middle" font-size="14" fill="#fff">Autres chiens, parc,</text>
+    <text x="1012" y="254" text-anchor="middle" font-size="14" fill="#fff">odeurs fortes.</text>
+    <text x="1012" y="294" text-anchor="middle" font-size="14" font-weight="700" fill="#fff2e8">Rappel + Pas bouger</text>
+    <text x="1012" y="318" text-anchor="middle" font-size="13" fill="#fff2e8">Sécurité au quotidien</text>
+  </g>
+  <text x="600" y="416" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#a9bdb2">Cap Canin — 10 minutes par jour suffisent pour ancrer ces réflexes</text>
+</svg>
