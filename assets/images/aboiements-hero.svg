@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-labelledby="t1 d1">
+  <title id="t1">Méthode positive en 3 étapes pour calmer les aboiements</title>
+  <desc id="d1">Déclencheur identifié, signal calme et redirection, puis récompense du silence.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3efe6"/>
+      <stop offset="100%" stop-color="#e6f2ec"/>
+    </linearGradient>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#154032" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="540" rx="20" fill="url(#bg)"/>
+  <text x="600" y="76" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" fill="#154032">Le protocole du calme en 3 étapes</text>
+  <text x="600" y="114" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#526058">Sans crier, sans punition violente — adapté au chiot comme au chien adulte</text>
+
+  <!-- Step 1 -->
+  <g filter="url(#sh)">
+    <rect x="70" y="165" width="310" height="295" rx="18" fill="#ffffff" stroke="#d8d1c4" stroke-width="2"/>
+  </g>
+  <circle cx="225" cy="228" r="34" fill="#fff2e8" stroke="#d96b27" stroke-width="3"/>
+  <text x="225" y="239" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" fill="#d96b27">1</text>
+  <text x="225" y="298" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#1f2924">Identifier la cause</text>
+  <text x="225" y="336" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#526058">Alerte, ennui, solitude,</text>
+  <text x="225" y="362" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#526058">demande ou frustration.</text>
+  <rect x="115" y="394" width="220" height="36" rx="18" fill="#fff2e8"/>
+  <text x="225" y="418" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#b95315">Journal d'observation</text>
+
+  <!-- Arrow 1 -->
+  <path d="M394 312 L430 312" stroke="#1f5c47" stroke-width="5" stroke-linecap="round"/>
+  <path d="M418 298 L434 312 L418 326" fill="none" stroke="#1f5c47" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 2 -->
+  <g filter="url(#sh)">
+    <rect x="445" y="165" width="310" height="295" rx="18" fill="#ffffff" stroke="#1f5c47" stroke-width="2.5"/>
+  </g>
+  <circle cx="600" cy="228" r="34" fill="#e6f2ec" stroke="#1f5c47" stroke-width="3"/>
+  <text x="600" y="239" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" fill="#1f5c47">2</text>
+  <text x="600" y="298" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#1f2924">Signal calme &amp; détour</text>
+  <text x="600" y="336" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#526058">Dire doucement « Merci, fini »</text>
+  <text x="600" y="362" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#526058">et éloigner du déclencheur.</text>
+  <rect x="490" y="394" width="220" height="36" rx="18" fill="#e6f2ec"/>
+  <text x="600" y="418" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#154032">Jamais de cris ni de colère</text>
+
+  <!-- Arrow 2 -->
+  <path d="M769 312 L805 312" stroke="#1f5c47" stroke-width="5" stroke-linecap="round"/>
+  <path d="M793 298 L809 312 L793 326" fill="none" stroke="#1f5c47" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 3 -->
+  <g filter="url(#sh)">
+    <rect x="820" y="165" width="310" height="295" rx="18" fill="#ffffff" stroke="#d8d1c4" stroke-width="2"/>
+  </g>
+  <circle cx="975" cy="228" r="34" fill="#1f5c47"/>
+  <text x="975" y="239" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" fill="#ffffff">3</text>
+  <text x="975" y="298" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#1f2924">Récompenser le silence</text>
+  <text x="975" y="336" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#526058">Dans les 2 secondes dès le</text>
+  <text x="975" y="362" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#526058">retour au calme sur son panier.</text>
+  <rect x="865" y="394" width="220" height="36" rx="18" fill="#1f5c47"/>
+  <text x="975" y="418" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Habitude durable</text>
+
+  <text x="600" y="506" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#526058">Cap Canin — Guide pratique d'éducation canine positive</text>
+</svg>
