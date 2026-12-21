@@ -1,33 +1,90 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://cap-canin.pages.dev/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cap-canin.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://cap-canin.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://cap-canin.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://cap-canin.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="fr-LU" href="https://cap-canin.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://cap-canin.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cap-canin.pages.dev/"/>
   </url>
   <url>
     <loc>https://cap-canin.pages.dev/proprete-chiot.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cap-canin.pages.dev/proprete-chiot.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://cap-canin.pages.dev/proprete-chiot.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://cap-canin.pages.dev/proprete-chiot.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://cap-canin.pages.dev/proprete-chiot.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-LU" href="https://cap-canin.pages.dev/proprete-chiot.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://cap-canin.pages.dev/proprete-chiot.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cap-canin.pages.dev/proprete-chiot.html"/>
+    <image:image>
+      <image:loc>https://cap-canin.pages.dev/assets/images/proprete-hero.jpg</image:loc>
+      <image:title>Apprendre la propreté à son chiot dehors en méthode positive</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://cap-canin.pages.dev/laisse-rappel.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cap-canin.pages.dev/laisse-rappel.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://cap-canin.pages.dev/laisse-rappel.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://cap-canin.pages.dev/laisse-rappel.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://cap-canin.pages.dev/laisse-rappel.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-LU" href="https://cap-canin.pages.dev/laisse-rappel.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://cap-canin.pages.dev/laisse-rappel.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cap-canin.pages.dev/laisse-rappel.html"/>
+    <image:image>
+      <image:loc>https://cap-canin.pages.dev/assets/images/laisse-hero.jpg</image:loc>
+      <image:title>Marche en laisse détendue en parc arboré</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://cap-canin.pages.dev/aboiements.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cap-canin.pages.dev/aboiements.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://cap-canin.pages.dev/aboiements.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://cap-canin.pages.dev/aboiements.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://cap-canin.pages.dev/aboiements.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-LU" href="https://cap-canin.pages.dev/aboiements.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://cap-canin.pages.dev/aboiements.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cap-canin.pages.dev/aboiements.html"/>
+    <image:image>
+      <image:loc>https://cap-canin.pages.dev/assets/images/aboiements-hero.jpg</image:loc>
+      <image:title>Maîtresse récompensant calmement son chien silencieux</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cap-canin.pages.dev/assets/images/aboiements-calme.jpg</image:loc>
+      <image:title>Chien apaisé sur son panier près d'une fenêtre lumineuse</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://cap-canin.pages.dev/methode-15-minutes.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cap-canin.pages.dev/methode-15-minutes.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://cap-canin.pages.dev/methode-15-minutes.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://cap-canin.pages.dev/methode-15-minutes.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://cap-canin.pages.dev/methode-15-minutes.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-LU" href="https://cap-canin.pages.dev/methode-15-minutes.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://cap-canin.pages.dev/methode-15-minutes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cap-canin.pages.dev/methode-15-minutes.html"/>
+    <image:image>
+      <image:loc>https://cap-canin.pages.dev/assets/images/methode-15min-hero.jpg</image:loc>
+      <image:title>Séance courte d'éducation canine en appartement</image:title>
+    </image:image>
   </url>
 </urlset>
