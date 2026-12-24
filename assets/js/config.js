@@ -14,7 +14,7 @@ window.CAP_CANIN_CONFIG = {
     lecons7: "https://1tpe.net/go.php?dat=ZHptYW4wNS5ib25jaGllbi4y&tk=",
     aboiements: "https://1tpe.net/go.php?dat=ZHptYW4wNS5ib25jaGllbi41&tk=",
     // Lien de paiement vendeur 1TPE
-    vendeur30j: "https://www.1tpe.net/checkout.php?u=dzman05&p=2"
+    vendeur30j: "https://www.1tpe.net/checkout.php?u=dzman05&p=2&data="
   },
 
   products: {
